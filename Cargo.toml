@@ -1,0 +1,14 @@
+[package]
+name = "dcp-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Disciplined convex programming core: DCP curvature checking at construction, epigraph canonicalization, barrier solver with duality-gap certificates"
+repository = "https://github.com/SuperInstance/dcp-core"
+documentation = "https://docs.rs/dcp-core"
+readme = "README.md"
+keywords = ["convex", "optimization", "dcp", "cvxpy", "modeling"]
+categories = ["science", "mathematics", "algorithms"]
+
+[dependencies]
